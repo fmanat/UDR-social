@@ -1,0 +1,19 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_disparus2026_B_Chirac_ivoire_V1_fb916 (live, 2026-12-10T18:00:00+01:00)
+HTTP 200
+[UDR publication] UDR_disparus2026_B_Chirac_ivoire_V1_fb916 — live — dépôt : 1 programmé
+
+Pack : Ils nous ont quittés en 2026 : Bernadette Chirac (UDR_disparus2026_B_Chirac_ivoire_V1_fb916)
+Mode : LIVE — posts programmés
+Rapport généré le 2026-12-07T08:10:26+00:00 (UTC)
+
+■ Facebook : PROGRAMMÉ
+    programmé pour 2026-12-10T17:00:00+00:00
+    date : 2026-12-10T17:00:00+00:00
+    id Post For Me : sp_2iHqCgdSZSDFjkj1odH6n
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796631037/udr-publish/UDR_disparus2026_B_Chirac_ivoire_V1_fb916/vertical.mp4
+
+RESULTAT_JSON_DEBUT
+{"errors":[],"generated_at":"2026-12-07T08:10:26+00:00","kind":"depot","media":{"vertical":{"file":"UDR_disparus2026_B_Chirac_ivoire_V1_9x16.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1796631037/udr-publish/UDR_disparus2026_B_Chirac_ivoire_V1_fb916/vertical.mp4"}},"mode":"live","networks":[{"api_error":"","label":"Facebook","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1796631037/udr-publish/UDR_disparus2026_B_Chirac_ivoire_V1_fb916/vertical.mp4"},"message":"programm\u00e9 pour 2026-12-10T17:00:00+00:00","network":"facebook","pfm_post_id":"sp_2iHqCgdSZSDFjkj1odH6n","scheduled_at":"2026-12-10T17:00:00+00:00","status":"programm\u00e9"}],"ok":true,"pack_id":"UDR_disparus2026_B_Chirac_ivoire_V1_fb916","refused":false,"report_subject":"[UDR publication] UDR_disparus2026_B_Chirac_ivoire_V1_fb916 \u2014 live \u2014 d\u00e9p\u00f4t : 1 programm\u00e9","report_text":"[UDR publication] UDR_disparus2026_B_Chirac_ivoire_V1_fb916 \u2014 live \u2014 d\u00e9p\u00f4t : 1 programm\u00e9\n\nPack : Ils nous ont quitt\u00e9s en 2026 : Bernadette Chirac (UDR_disparus2026_B_Chirac_ivoire_V1_fb916)\nMode : LIVE \u2014 posts programm\u00e9s\nRapport g\u00e9n\u00e9r\u00e9 le 2026-12-07T08:10:26+00:00 (UTC)\n\n\u25a0 Facebook : PROGRAMM\u00c9\n    programm\u00e9 pour 2026-12-10T17:00:00+00:00\n    date : 2026-12-10T17:00:00+00:00\n    id Post For Me : sp_2iHqCgdSZSDFjkj1odH6n\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796631037/udr-publish/UDR_disparus2026_B_Chirac_ivoire_V1_fb916/vertical.mp4\n","skipped":[],"summary":{"programm\u00e9":1},"title":"Ils nous ont quitt\u00e9s en 2026 : Bernadette Chirac","warnings":[]}
+
+RESULTAT_JSON_FIN
