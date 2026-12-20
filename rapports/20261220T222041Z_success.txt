@@ -1,0 +1,67 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_jourpourjour_S_Prokofiev_ivoire_V1 (live, 2027-03-05T09:00:00+01:00)
+HTTP 200
+[UDR publication] UDR_jourpourjour_S_Prokofiev_ivoire_V1 — live — dépôt : 9 programmé
+
+Pack : Jour pour jour : Sergueï Prokofiev, 5 mars 1953 (UDR_jourpourjour_S_Prokofiev_ivoire_V1)
+Mode : LIVE — posts programmés
+Rapport généré le 2026-12-20T22:20:17+00:00 (UTC)
+
+■ Facebook : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_YiIrmaykK6FdUxMRZggPe
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4
+
+■ Instagram : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_EY7nyD9ussiv3kOaE5W
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4
+
+■ YouTube : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_14BUXZhi3Xq1xuAXgZHs
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4
+
+■ YouTube Shorts : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_ObL4BGeBqN0PqzVqoZ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4
+
+■ TikTok : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_LLpaESkg1iiy8ygU4mL3
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4
+
+■ LinkedIn : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_kJM3FqB8lrqqDY8K1eU
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4
+
+■ X : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_Y3eNA3K3D7SAn8HUf9ciD
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (fil) : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_21cMJRrVnPo4C8RvSEO4
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (Reel) : PROGRAMMÉ
+    programmé pour 2027-03-05T08:00:00+00:00
+    date : 2027-03-05T08:00:00+00:00
+    id Post For Me : sp_KKCQZ7hgUK9UKmsDANhEB
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4
+
+RESULTAT_JSON_DEBUT
+{"errors":[],"generated_at":"2026-12-20T22:20:17+00:00","kind":"depot","media":{"horizontal":{"file":"UDR_jourpourjour_S_Prokofiev_ivoire_V1_16x9.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4"},"vertical":{"file":"UDR_jourpourjour_S_Prokofiev_ivoire_V1_9x16.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4"}},"mode":"live","networks":[{"api_error":"","label":"Facebook","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"facebook","pfm_post_id":"sp_YiIrmaykK6FdUxMRZggPe","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Instagram","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"instagram","pfm_post_id":"sp_EY7nyD9ussiv3kOaE5W","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"youtube","pfm_post_id":"sp_14BUXZhi3Xq1xuAXgZHs","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube Shorts","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"youtube_shorts","pfm_post_id":"sp_ObL4BGeBqN0PqzVqoZ","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"TikTok","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"tiktok","pfm_post_id":"sp_LLpaESkg1iiy8ygU4mL3","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"LinkedIn","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"linkedin","pfm_post_id":"sp_kJM3FqB8lrqqDY8K1eU","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"X","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"x","pfm_post_id":"sp_Y3eNA3K3D7SAn8HUf9ciD","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (fil)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"facebook_repere","pfm_post_id":"sp_21cMJRrVnPo4C8RvSEO4","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (Reel)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-03-05T08:00:00+00:00","network":"facebook_repere_reel","pfm_post_id":"sp_KKCQZ7hgUK9UKmsDANhEB","scheduled_at":"2027-03-05T08:00:00+00:00","status":"programm\u00e9"}],"ok":true,"pack_id":"UDR_jourpourjour_S_Prokofiev_ivoire_V1","refused":false,"report_subject":"[UDR publication] UDR_jourpourjour_S_Prokofiev_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9","report_text":"[UDR publication] UDR_jourpourjour_S_Prokofiev_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9\n\nPack : Jour pour jour : Sergue\u00ef Prokofiev, 5 mars 1953 (UDR_jourpourjour_S_Prokofiev_ivoire_V1)\nMode : LIVE \u2014 posts programm\u00e9s\nRapport g\u00e9n\u00e9r\u00e9 le 2026-12-20T22:20:17+00:00 (UTC)\n\n\u25a0 Facebook : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_YiIrmaykK6FdUxMRZggPe\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4\n\n\u25a0 Instagram : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_EY7nyD9ussiv3kOaE5W\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4\n\n\u25a0 YouTube : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_14BUXZhi3Xq1xuAXgZHs\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4\n\n\u25a0 YouTube Shorts : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_ObL4BGeBqN0PqzVqoZ\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4\n\n\u25a0 TikTok : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_LLpaESkg1iiy8ygU4mL3\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4\n\n\u25a0 LinkedIn : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_kJM3FqB8lrqqDY8K1eU\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4\n\n\u25a0 X : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_Y3eNA3K3D7SAn8HUf9ciD\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (fil) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_21cMJRrVnPo4C8RvSEO4\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805220/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (Reel) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-03-05T08:00:00+00:00\n    date : 2027-03-05T08:00:00+00:00\n    id Post For Me : sp_KKCQZ7hgUK9UKmsDANhEB\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797805222/udr-publish/UDR_jourpourjour_S_Prokofiev_ivoire_V1/vertical.mp4\n","skipped":[],"summary":{"programm\u00e9":9},"title":"Jour pour jour : Sergue\u00ef Prokofiev, 5 mars 1953","warnings":[]}
+
+RESULTAT_JSON_FIN
