@@ -1,0 +1,67 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_jourpourjour_A_Dvorak_ivoire_V1 (live, 2027-05-01T09:00:00+01:00)
+HTTP 200
+[UDR publication] UDR_jourpourjour_A_Dvorak_ivoire_V1 — live — dépôt : 9 programmé
+
+Pack : Jour pour jour : Antonín Dvořák, 1er mai 1904 (UDR_jourpourjour_A_Dvorak_ivoire_V1)
+Mode : LIVE — posts programmés
+Rapport généré le 2026-12-21T00:24:06+00:00 (UTC)
+
+■ Facebook : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_vqCLMyrZN0Ry5pRJZe8go
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4
+
+■ Instagram : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_donpyOmu7EB5FzXQ84teH
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4
+
+■ YouTube : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_nwVrmMfVIySRNffdRLpQ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4
+
+■ YouTube Shorts : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_jf4WGoov4RhgTDEtQbyw
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4
+
+■ TikTok : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_hDaF39hjGhDo9OdcqCHX
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4
+
+■ LinkedIn : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_Fpo2K7nbwaVU1fKbyWgBB
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4
+
+■ X : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_070aAocRvRXjMbiqpSBmj
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (fil) : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_ENP4rGHCSMKpIdkC4P
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (Reel) : PROGRAMMÉ
+    programmé pour 2027-05-01T08:00:00+00:00
+    date : 2027-05-01T08:00:00+00:00
+    id Post For Me : sp_2Rh1FKOibeT2Kri6lbB9V
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4
+
+RESULTAT_JSON_DEBUT
+{"errors":[],"generated_at":"2026-12-21T00:24:06+00:00","kind":"depot","media":{"horizontal":{"file":"UDR_jourpourjour_A_Dvorak_ivoire_V1_16x9.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4"},"vertical":{"file":"UDR_jourpourjour_A_Dvorak_ivoire_V1_9x16.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4"}},"mode":"live","networks":[{"api_error":"","label":"Facebook","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"facebook","pfm_post_id":"sp_vqCLMyrZN0Ry5pRJZe8go","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Instagram","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"instagram","pfm_post_id":"sp_donpyOmu7EB5FzXQ84teH","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"youtube","pfm_post_id":"sp_nwVrmMfVIySRNffdRLpQ","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube Shorts","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"youtube_shorts","pfm_post_id":"sp_jf4WGoov4RhgTDEtQbyw","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"TikTok","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"tiktok","pfm_post_id":"sp_hDaF39hjGhDo9OdcqCHX","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"LinkedIn","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"linkedin","pfm_post_id":"sp_Fpo2K7nbwaVU1fKbyWgBB","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"X","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"x","pfm_post_id":"sp_070aAocRvRXjMbiqpSBmj","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (fil)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"facebook_repere","pfm_post_id":"sp_ENP4rGHCSMKpIdkC4P","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (Reel)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-01T08:00:00+00:00","network":"facebook_repere_reel","pfm_post_id":"sp_2Rh1FKOibeT2Kri6lbB9V","scheduled_at":"2027-05-01T08:00:00+00:00","status":"programm\u00e9"}],"ok":true,"pack_id":"UDR_jourpourjour_A_Dvorak_ivoire_V1","refused":false,"report_subject":"[UDR publication] UDR_jourpourjour_A_Dvorak_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9","report_text":"[UDR publication] UDR_jourpourjour_A_Dvorak_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9\n\nPack : Jour pour jour : Anton\u00edn Dvo\u0159\u00e1k, 1er mai 1904 (UDR_jourpourjour_A_Dvorak_ivoire_V1)\nMode : LIVE \u2014 posts programm\u00e9s\nRapport g\u00e9n\u00e9r\u00e9 le 2026-12-21T00:24:06+00:00 (UTC)\n\n\u25a0 Facebook : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_vqCLMyrZN0Ry5pRJZe8go\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4\n\n\u25a0 Instagram : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_donpyOmu7EB5FzXQ84teH\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4\n\n\u25a0 YouTube : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_nwVrmMfVIySRNffdRLpQ\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4\n\n\u25a0 YouTube Shorts : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_jf4WGoov4RhgTDEtQbyw\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4\n\n\u25a0 TikTok : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_hDaF39hjGhDo9OdcqCHX\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4\n\n\u25a0 LinkedIn : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_Fpo2K7nbwaVU1fKbyWgBB\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4\n\n\u25a0 X : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_070aAocRvRXjMbiqpSBmj\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (fil) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_ENP4rGHCSMKpIdkC4P\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812647/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (Reel) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-01T08:00:00+00:00\n    date : 2027-05-01T08:00:00+00:00\n    id Post For Me : sp_2Rh1FKOibeT2Kri6lbB9V\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797812648/udr-publish/UDR_jourpourjour_A_Dvorak_ivoire_V1/vertical.mp4\n","skipped":[],"summary":{"programm\u00e9":9},"title":"Jour pour jour : Anton\u00edn Dvo\u0159\u00e1k, 1er mai 1904","warnings":[]}
+
+RESULTAT_JSON_FIN
