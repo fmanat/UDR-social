@@ -1,0 +1,66 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_jourpourjour_E_Hopper_ivoire_V1 (live, 2027-05-15T09:00:00+01:00)
+HTTP 200
+[UDR publication] UDR_jourpourjour_E_Hopper_ivoire_V1 — live — dépôt : 8 programmé, 1 en erreur
+
+Pack : Jour pour jour : Edward Hopper, 15 mai 1967 (UDR_jourpourjour_E_Hopper_ivoire_V1)
+Mode : LIVE — posts programmés
+Rapport généré le 2026-12-21T00:54:24+00:00 (UTC)
+
+■ Facebook : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_4ubRDsVAM9CPGuTaygMLy
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4
+
+■ Instagram : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_Ss4pYPoSbCdJIloCxUmq
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4
+
+■ YouTube : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_Mpp0ezPuWL4IP6iCc5hy
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4
+
+■ YouTube Shorts : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_MrPqaP2u00aQiNTnkt1
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4
+
+■ TikTok : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_kAjidF0DMgf1GrMDu5oPn
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4
+
+■ LinkedIn : EN ERREUR
+    HTTP 502 : {'code': 'err:frontline:upstream:bad_gateway', 'message': 'Failed to connect to the application. Please try again or contact support at support@unkey.com.'}
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4
+    réponse de l'API : {"meta":{"requestId":"req_GwHKF3pi6"},"error":{"code":"err:frontline:upstream:bad_gateway","message":"Failed to connect to the application. Please try again or contact support at support@unkey.com."}}
+
+■ X : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_so4XNDCx3yApKn17JuxFk
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (fil) : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_f1DtRXERpPKH25rsDrEU
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (Reel) : PROGRAMMÉ
+    programmé pour 2027-05-15T08:00:00+00:00
+    date : 2027-05-15T08:00:00+00:00
+    id Post For Me : sp_ccJWCUMNcD0toHQZqWMQ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4
+
+RESULTAT_JSON_DEBUT
+{"errors":[],"generated_at":"2026-12-21T00:54:24+00:00","kind":"depot","media":{"horizontal":{"file":"UDR_jourpourjour_E_Hopper_ivoire_V1_16x9.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4"},"vertical":{"file":"UDR_jourpourjour_E_Hopper_ivoire_V1_9x16.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4"}},"mode":"live","networks":[{"api_error":"","label":"Facebook","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"facebook","pfm_post_id":"sp_4ubRDsVAM9CPGuTaygMLy","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Instagram","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"instagram","pfm_post_id":"sp_Ss4pYPoSbCdJIloCxUmq","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"youtube","pfm_post_id":"sp_Mpp0ezPuWL4IP6iCc5hy","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube Shorts","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"youtube_shorts","pfm_post_id":"sp_MrPqaP2u00aQiNTnkt1","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"TikTok","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"tiktok","pfm_post_id":"sp_kAjidF0DMgf1GrMDu5oPn","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"{\"meta\":{\"requestId\":\"req_GwHKF3pi6\"},\"error\":{\"code\":\"err:frontline:upstream:bad_gateway\",\"message\":\"Failed to connect to the application. Please try again or contact support at support@unkey.com.\"}}","label":"LinkedIn","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4"},"message":"HTTP 502 : {'code': 'err:frontline:upstream:bad_gateway', 'message': 'Failed to connect to the application. Please try again or contact support at support@unkey.com.'}","network":"linkedin","pfm_post_id":null,"scheduled_at":null,"status":"en erreur"},{"api_error":"","label":"X","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"x","pfm_post_id":"sp_so4XNDCx3yApKn17JuxFk","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (fil)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"facebook_repere","pfm_post_id":"sp_f1DtRXERpPKH25rsDrEU","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (Reel)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-15T08:00:00+00:00","network":"facebook_repere_reel","pfm_post_id":"sp_ccJWCUMNcD0toHQZqWMQ","scheduled_at":"2027-05-15T08:00:00+00:00","status":"programm\u00e9"}],"ok":false,"pack_id":"UDR_jourpourjour_E_Hopper_ivoire_V1","refused":false,"report_subject":"[UDR publication] UDR_jourpourjour_E_Hopper_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 8 programm\u00e9, 1 en erreur","report_text":"[UDR publication] UDR_jourpourjour_E_Hopper_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 8 programm\u00e9, 1 en erreur\n\nPack : Jour pour jour : Edward Hopper, 15 mai 1967 (UDR_jourpourjour_E_Hopper_ivoire_V1)\nMode : LIVE \u2014 posts programm\u00e9s\nRapport g\u00e9n\u00e9r\u00e9 le 2026-12-21T00:54:24+00:00 (UTC)\n\n\u25a0 Facebook : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_4ubRDsVAM9CPGuTaygMLy\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4\n\n\u25a0 Instagram : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_Ss4pYPoSbCdJIloCxUmq\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4\n\n\u25a0 YouTube : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_Mpp0ezPuWL4IP6iCc5hy\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4\n\n\u25a0 YouTube Shorts : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_MrPqaP2u00aQiNTnkt1\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4\n\n\u25a0 TikTok : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_kAjidF0DMgf1GrMDu5oPn\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4\n\n\u25a0 LinkedIn : EN ERREUR\n    HTTP 502 : {'code': 'err:frontline:upstream:bad_gateway', 'message': 'Failed to connect to the application. Please try again or contact support at support@unkey.com.'}\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4\n    r\u00e9ponse de l'API : {\"meta\":{\"requestId\":\"req_GwHKF3pi6\"},\"error\":{\"code\":\"err:frontline:upstream:bad_gateway\",\"message\":\"Failed to connect to the application. Please try again or contact support at support@unkey.com.\"}}\n\n\u25a0 X : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_so4XNDCx3yApKn17JuxFk\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (fil) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_f1DtRXERpPKH25rsDrEU\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814465/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (Reel) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-15T08:00:00+00:00\n    date : 2027-05-15T08:00:00+00:00\n    id Post For Me : sp_ccJWCUMNcD0toHQZqWMQ\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797814466/udr-publish/UDR_jourpourjour_E_Hopper_ivoire_V1/vertical.mp4\n","skipped":[],"summary":{"en erreur":1,"programm\u00e9":8},"title":"Jour pour jour : Edward Hopper, 15 mai 1967","warnings":[]}
+
+RESULTAT_JSON_FIN
