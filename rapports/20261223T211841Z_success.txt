@@ -1,0 +1,67 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_jourpourjour_J_Haydn_ivoire_V1 (live, 2027-05-31T09:00:00+02:00)
+HTTP 200
+[UDR publication] UDR_jourpourjour_J_Haydn_ivoire_V1 — live — dépôt : 9 programmé
+
+Pack : Jour pour jour : Joseph Haydn, 31 mai 1809 (UDR_jourpourjour_J_Haydn_ivoire_V1)
+Mode : LIVE — posts programmés
+Rapport généré le 2026-12-23T21:18:28+00:00 (UTC)
+
+■ Facebook : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_nws8hahtxKsdM169n27Z
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4
+
+■ Instagram : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_mPMSeWW3MYu89WqHfM4w3
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4
+
+■ YouTube : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_hFYkqi9mMHoCpn8WPHBho
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4
+
+■ YouTube Shorts : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_gky2DepiaaRvMh21juau
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4
+
+■ TikTok : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_b6HqAyWTnZW8NiLhPl9RW
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4
+
+■ LinkedIn : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_yM6AvjKnlloPg3Xc07Xtl
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4
+
+■ X : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_mezMxPtFwYnsqBB9HGhJ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (fil) : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_Np9ZFO2Fxy3dXkdhi4Et
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (Reel) : PROGRAMMÉ
+    programmé pour 2027-05-31T07:00:00+00:00
+    date : 2027-05-31T07:00:00+00:00
+    id Post For Me : sp_YLRi2RaCFCFRTSsrbNZ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4
+
+RESULTAT_JSON_DEBUT
+{"errors":[],"generated_at":"2026-12-23T21:18:28+00:00","kind":"depot","media":{"horizontal":{"file":"UDR_jourpourjour_J_Haydn_ivoire_V1_16x9.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4"},"vertical":{"file":"UDR_jourpourjour_J_Haydn_ivoire_V1_9x16.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4"}},"mode":"live","networks":[{"api_error":"","label":"Facebook","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"facebook","pfm_post_id":"sp_nws8hahtxKsdM169n27Z","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Instagram","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"instagram","pfm_post_id":"sp_mPMSeWW3MYu89WqHfM4w3","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"youtube","pfm_post_id":"sp_hFYkqi9mMHoCpn8WPHBho","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube Shorts","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"youtube_shorts","pfm_post_id":"sp_gky2DepiaaRvMh21juau","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"TikTok","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"tiktok","pfm_post_id":"sp_b6HqAyWTnZW8NiLhPl9RW","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"LinkedIn","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"linkedin","pfm_post_id":"sp_yM6AvjKnlloPg3Xc07Xtl","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"X","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"x","pfm_post_id":"sp_mezMxPtFwYnsqBB9HGhJ","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (fil)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"facebook_repere","pfm_post_id":"sp_Np9ZFO2Fxy3dXkdhi4Et","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (Reel)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-05-31T07:00:00+00:00","network":"facebook_repere_reel","pfm_post_id":"sp_YLRi2RaCFCFRTSsrbNZ","scheduled_at":"2027-05-31T07:00:00+00:00","status":"programm\u00e9"}],"ok":true,"pack_id":"UDR_jourpourjour_J_Haydn_ivoire_V1","refused":false,"report_subject":"[UDR publication] UDR_jourpourjour_J_Haydn_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9","report_text":"[UDR publication] UDR_jourpourjour_J_Haydn_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9\n\nPack : Jour pour jour : Joseph Haydn, 31 mai 1809 (UDR_jourpourjour_J_Haydn_ivoire_V1)\nMode : LIVE \u2014 posts programm\u00e9s\nRapport g\u00e9n\u00e9r\u00e9 le 2026-12-23T21:18:28+00:00 (UTC)\n\n\u25a0 Facebook : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_nws8hahtxKsdM169n27Z\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4\n\n\u25a0 Instagram : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_mPMSeWW3MYu89WqHfM4w3\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4\n\n\u25a0 YouTube : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_hFYkqi9mMHoCpn8WPHBho\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4\n\n\u25a0 YouTube Shorts : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_gky2DepiaaRvMh21juau\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4\n\n\u25a0 TikTok : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_b6HqAyWTnZW8NiLhPl9RW\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4\n\n\u25a0 LinkedIn : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_yM6AvjKnlloPg3Xc07Xtl\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4\n\n\u25a0 X : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_mezMxPtFwYnsqBB9HGhJ\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (fil) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_Np9ZFO2Fxy3dXkdhi4Et\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060711/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (Reel) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-05-31T07:00:00+00:00\n    date : 2027-05-31T07:00:00+00:00\n    id Post For Me : sp_YLRi2RaCFCFRTSsrbNZ\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798060713/udr-publish/UDR_jourpourjour_J_Haydn_ivoire_V1/vertical.mp4\n","skipped":[],"summary":{"programm\u00e9":9},"title":"Jour pour jour : Joseph Haydn, 31 mai 1809","warnings":[]}
+
+RESULTAT_JSON_FIN
