@@ -1,0 +1,67 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_jourpourjour_G_Garibaldi_ivoire_V1 (live, 2027-06-02T09:00:00+02:00)
+HTTP 200
+[UDR publication] UDR_jourpourjour_G_Garibaldi_ivoire_V1 — live — dépôt : 9 programmé
+
+Pack : Jour pour jour : Giuseppe Garibaldi, 2 juin 1882 (UDR_jourpourjour_G_Garibaldi_ivoire_V1)
+Mode : LIVE — posts programmés
+Rapport généré le 2026-12-23T21:24:19+00:00 (UTC)
+
+■ Facebook : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_FRBMwMCgVm1E3khNuuN
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4
+
+■ Instagram : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_gw6ASlk7Cnw2WmJx5axhh
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4
+
+■ YouTube : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_hy8ULD7GRMo0sg0ObP5gH
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4
+
+■ YouTube Shorts : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_RdlCYaknv7n5T6PphahQ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4
+
+■ TikTok : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_eHbVXs65Pje7ZR3mAFkH
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4
+
+■ LinkedIn : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_fyxmDD6D3cN0alC89i02
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4
+
+■ X : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_J8yZTGcMJmpaRNnIO0r
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (fil) : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_476OfGbGwMcmD1dOGdk
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (Reel) : PROGRAMMÉ
+    programmé pour 2027-06-02T07:00:00+00:00
+    date : 2027-06-02T07:00:00+00:00
+    id Post For Me : sp_E52xzN2vI2V90M53bq5i
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4
+
+RESULTAT_JSON_DEBUT
+{"errors":[],"generated_at":"2026-12-23T21:24:19+00:00","kind":"depot","media":{"horizontal":{"file":"UDR_jourpourjour_G_Garibaldi_ivoire_V1_16x9.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4"},"vertical":{"file":"UDR_jourpourjour_G_Garibaldi_ivoire_V1_9x16.mp4","reused":false,"url":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4"}},"mode":"live","networks":[{"api_error":"","label":"Facebook","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"facebook","pfm_post_id":"sp_FRBMwMCgVm1E3khNuuN","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Instagram","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"instagram","pfm_post_id":"sp_gw6ASlk7Cnw2WmJx5axhh","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"youtube","pfm_post_id":"sp_hy8ULD7GRMo0sg0ObP5gH","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"YouTube Shorts","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"youtube_shorts","pfm_post_id":"sp_RdlCYaknv7n5T6PphahQ","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"TikTok","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"tiktok","pfm_post_id":"sp_eHbVXs65Pje7ZR3mAFkH","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"LinkedIn","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"linkedin","pfm_post_id":"sp_fyxmDD6D3cN0alC89i02","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"X","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"x","pfm_post_id":"sp_J8yZTGcMJmpaRNnIO0r","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (fil)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"facebook_repere","pfm_post_id":"sp_476OfGbGwMcmD1dOGdk","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"},{"api_error":"","label":"Rep\u00e8re Fun\u00e9raire (Reel)","links":{"video":"https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4"},"message":"programm\u00e9 pour 2027-06-02T07:00:00+00:00","network":"facebook_repere_reel","pfm_post_id":"sp_E52xzN2vI2V90M53bq5i","scheduled_at":"2027-06-02T07:00:00+00:00","status":"programm\u00e9"}],"ok":true,"pack_id":"UDR_jourpourjour_G_Garibaldi_ivoire_V1","refused":false,"report_subject":"[UDR publication] UDR_jourpourjour_G_Garibaldi_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9","report_text":"[UDR publication] UDR_jourpourjour_G_Garibaldi_ivoire_V1 \u2014 live \u2014 d\u00e9p\u00f4t : 9 programm\u00e9\n\nPack : Jour pour jour : Giuseppe Garibaldi, 2 juin 1882 (UDR_jourpourjour_G_Garibaldi_ivoire_V1)\nMode : LIVE \u2014 posts programm\u00e9s\nRapport g\u00e9n\u00e9r\u00e9 le 2026-12-23T21:24:19+00:00 (UTC)\n\n\u25a0 Facebook : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_FRBMwMCgVm1E3khNuuN\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4\n\n\u25a0 Instagram : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_gw6ASlk7Cnw2WmJx5axhh\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4\n\n\u25a0 YouTube : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_hy8ULD7GRMo0sg0ObP5gH\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4\n\n\u25a0 YouTube Shorts : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_RdlCYaknv7n5T6PphahQ\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4\n\n\u25a0 TikTok : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_eHbVXs65Pje7ZR3mAFkH\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4\n\n\u25a0 LinkedIn : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_fyxmDD6D3cN0alC89i02\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4\n\n\u25a0 X : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_J8yZTGcMJmpaRNnIO0r\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (fil) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_476OfGbGwMcmD1dOGdk\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061060/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/horizontal.mp4\n\n\u25a0 Rep\u00e8re Fun\u00e9raire (Reel) : PROGRAMM\u00c9\n    programm\u00e9 pour 2027-06-02T07:00:00+00:00\n    date : 2027-06-02T07:00:00+00:00\n    id Post For Me : sp_E52xzN2vI2V90M53bq5i\n    vid\u00e9o : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798061062/udr-publish/UDR_jourpourjour_G_Garibaldi_ivoire_V1/vertical.mp4\n","skipped":[],"summary":{"programm\u00e9":9},"title":"Jour pour jour : Giuseppe Garibaldi, 2 juin 1882","warnings":[]}
+
+RESULTAT_JSON_FIN
