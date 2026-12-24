@@ -1,0 +1,60 @@
+Clé reçue : 64 caractères
+Suivi du pack UDR_jourpourjour_S_Moati_ivoire_V1
+[UDR publication] UDR_jourpourjour_S_Moati_ivoire_V1 — suivi : 8 publié, 1 à vérifier
+
+Rapport généré le 2026-12-24T08:15:00+00:00 (UTC)
+
+■ Facebook : PUBLIÉ
+    publié
+    id Post For Me : sp_86Atf8pOj9HmwfzgzVcb
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588607/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/vertical.mp4
+    post : https://facebook.com/1123271940877731/videos/3208700322653670
+
+■ Instagram : PUBLIÉ
+    publié
+    id Post For Me : sp_wBjLipEPhGfGj6xXxgpU
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588607/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/vertical.mp4
+    post : https://www.instagram.com/reel/DhFh2azhAlX/
+
+■ YouTube : PUBLIÉ
+    publié
+    id Post For Me : sp_R1btlIUHyA6rkP62dxzM
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588602/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/horizontal.mp4
+    post : https://www.youtube.com/watch?v=1fSH37AFL4Q
+
+■ YouTube Shorts : PUBLIÉ
+    publié
+    id Post For Me : sp_LFKXyY160GdZJVPh2qOA
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588607/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/vertical.mp4
+    post : https://www.youtube.com/watch?v=ONV0muSaM8o
+
+■ TikTok : À VÉRIFIER
+    échec déclaré par Post For Me (TikTok encore en traitement) mais la vidéo peut avoir été publiée : vérifier sur le compte TikTok
+    id Post For Me : sp_HUn1L4rBpgp6MzxNwyUdK
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588607/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/vertical.mp4
+    réponse de l'API : TikTok is still processing this post after the task timed out. Publication could not be confirmed. Check with TikTok to confirm its final status.
+
+■ LinkedIn : PUBLIÉ
+    publié
+    id Post For Me : sp_G5baKfxUL5HO2Ivl1dwNL
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588602/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/horizontal.mp4
+    post : https://www.linkedin.com/feed/update/urn:li:ugcPost:7539636243890888705
+
+■ X : PUBLIÉ
+    publié
+    id Post For Me : sp_Z1er4RHh2suYFY8EE7W8t
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588602/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/horizontal.mp4
+    post : https://twitter.com/user/status/2133870580956880940
+
+■ Repère Funéraire (fil) : PUBLIÉ
+    publié
+    id Post For Me : sp_d53xy64qbiRTdnaLW0Lzq
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588602/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/horizontal.mp4
+    post : https://facebook.com/1457549967433001/videos/2688689661644266
+
+■ Repère Funéraire (Reel) : PUBLIÉ
+    publié
+    id Post For Me : sp_r5Sk2o0QlYTb0V8Bbbwq
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797588607/udr-publish/UDR_jourpourjour_S_Moati_ivoire_V1/vertical.mp4
+    post : https://www.facebook.com/reel/2294159024482943/
+
