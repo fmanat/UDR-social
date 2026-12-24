@@ -1,0 +1,54 @@
+Clé reçue : 64 caractères
+Suivi du pack UDR_jourpourjour_W_Sheller_ivoire_V1
+[UDR publication] UDR_jourpourjour_W_Sheller_ivoire_V1 — suivi : 3 publié, 6 en erreur
+
+Rapport généré le 2026-12-24T08:15:51+00:00 (UTC)
+
+■ Facebook : PUBLIÉ
+    publié
+    id Post For Me : sp_yexHC4tACb1ylL7iq8wSt
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587481/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/vertical.mp4
+    post : https://facebook.com/1123271940877731/videos/2436634967279376
+
+■ Instagram : PUBLIÉ
+    publié
+    id Post For Me : sp_OEiekruw4ELWwqWlZKnQ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587481/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/vertical.mp4
+    post : https://www.instagram.com/reel/DhFgF4AhpZ1/
+
+■ YouTube : PUBLIÉ
+    publié
+    id Post For Me : sp_QgHDQ1Tpg8u5PRMiX0AL
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587476/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/horizontal.mp4
+    post : https://www.youtube.com/watch?v=CYH8TNQR_0E
+
+■ YouTube Shorts : EN ERREUR
+    suivi impossible : HTTP 429 : {'code': 'err:frontline:client:rate_limited', 'message': 'Rate limit exceeded. Please try again later.'}
+    id Post For Me : sp_eJM9FB6SHbLtQthCa3Ggn
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587481/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/vertical.mp4
+
+■ TikTok : EN ERREUR
+    suivi impossible : HTTP 429 : {'code': 'err:frontline:client:rate_limited', 'message': 'Rate limit exceeded. Please try again later.'}
+    id Post For Me : sp_evHffmIaobtpfQ7Cup4lF
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587481/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/vertical.mp4
+
+■ LinkedIn : EN ERREUR
+    suivi impossible : HTTP 429 : {'code': 'err:frontline:client:rate_limited', 'message': 'Rate limit exceeded. Please try again later.'}
+    id Post For Me : sp_MRGbbo9zuVtbhZOc0ro
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587476/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/horizontal.mp4
+
+■ X : EN ERREUR
+    suivi impossible : HTTP 429 : {'code': 'err:frontline:client:rate_limited', 'message': 'Rate limit exceeded. Please try again later.'}
+    id Post For Me : sp_0q8EvivtfFbwaMsrdO7Wm
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587476/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (fil) : EN ERREUR
+    suivi impossible : HTTP 429 : {'code': 'err:frontline:client:rate_limited', 'message': 'Rate limit exceeded. Please try again later.'}
+    id Post For Me : sp_uKPifxtWdY8G95KCnPbl
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587476/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/horizontal.mp4
+
+■ Repère Funéraire (Reel) : EN ERREUR
+    suivi impossible : HTTP 429 : {'code': 'err:frontline:client:rate_limited', 'message': 'Rate limit exceeded. Please try again later.'}
+    id Post For Me : sp_qUcs3xajlfZ3rhl7sNMDv
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1797587481/udr-publish/UDR_jourpourjour_W_Sheller_ivoire_V1/vertical.mp4
+
