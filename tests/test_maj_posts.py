@@ -6,7 +6,7 @@ import pytest
 from udr_publish.journal import Journal
 from udr_publish.postforme import ApiPost, PostForMeError
 
-spec = importlib.util.spec_from_file_location("maj", Path(__file__).parent.parent / "scripts" / "maj_youtube.py")
+spec = importlib.util.spec_from_file_location("maj", Path(__file__).parent.parent / "scripts" / "maj_posts.py")
 maj = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(maj)
 
@@ -50,7 +50,8 @@ class Faux:
 
 
 @pytest.fixture
-def lancer(tmp_path):
+def lancer(tmp_path, monkeypatch):
+    monkeypatch.setattr(maj, "_LIENS", {"https://ok.fr/": True, "https://absente.fr/": False})
     journal = Journal(tmp_path / "j.jsonl", tmp_path / "l")
     return journal, tmp_path / "s.jsonl", lambda c, modifier=True, e=E: maj.corriger(
         c, journal, tmp_path / "s.jsonl", e, "spc_y", modifier, attente=0)
@@ -87,3 +88,19 @@ def test_ne_touche_ni_publie_ni_date_changee(lancer):
     f = lancer[2]
     assert f(Faux(status="processed")).startswith("sauté")
     assert f(Faux(), e={**E, "scheduled_at": "2030-02-01T08:00:00+00:00"}).startswith("sauté")
+
+
+def test_lien_absent_laisse_le_post_intact(lancer):
+    c = Faux()
+    r = lancer[2](c, e={**E, "text": "voir https://absente.fr/"})
+    assert r.startswith("sauté : page pas en ligne") and not c.puts
+    assert lancer[2](c, e={**E, "text": "voir https://ok.fr/"}) == "corrigé"
+
+
+@pytest.mark.parametrize("reseau,attendu", [
+    ("facebook", {"placement": "timeline"}), ("facebook_repere", {"placement": "timeline"}),
+    ("facebook_repere_reel", {"placement": "reels"}), ("linkedin", None), ("x", None)])
+def test_reglages_par_reseau(reseau, attendu):
+    b = maj.corps({"pack": "P", "network": reseau, "media_url": "u", "text": "t", "scheduled_at": "d"}, "spc")
+    assert b.get("account_configurations") == (
+        attendu and [{"social_account_id": "spc", "configuration": attendu}]) and "thumbnail_timestamp_ms" not in b["media"][0]

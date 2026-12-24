@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""Corrige des posts YouTube DÉJÀ PROGRAMMÉS chez Post For Me (texte, mots-clés, miniature).
+"""Corrige des posts DÉJÀ PROGRAMMÉS chez Post For Me, tous réseaux (texte ; YouTube : mots-clés, miniature).
 
-Même vidéo, même titre, même date, même compte. À lancer là où vivent les variables du
+Même vidéo, même titre, même date, même compte. Un texte dont le lien ne répond pas (page pas encore
+en ligne) n'est pas posé : le post garde son texte d'origine. À lancer là où vivent les variables du
 service de publication (serveur Contabo), avec le même PUBLISH_DATA_DIR.
 
-  python scripts/maj_youtube.py <fichier.json>            contrôle seul, rien n'est modifié
-  python scripts/maj_youtube.py <fichier.json> --un       corrige UN post : le plus lointain
-  python scripts/maj_youtube.py <fichier.json> --tout     corrige tous les autres
+  python scripts/maj_posts.py <fichier.json>            contrôle seul, rien n'est modifié
+  python scripts/maj_posts.py <fichier.json> --un       corrige UN post : le plus lointain
+  python scripts/maj_posts.py <fichier.json> --tout     corrige tous les autres
 
 Relançable : un post déjà corrigé est sauté. Avant chaque modification, l'état d'origine est
-sauvegardé dans PUBLISH_DATA_DIR/maj-youtube-sauvegarde.jsonl. Arrêt après 3 erreurs de suite.
+sauvegardé dans PUBLISH_DATA_DIR/maj-posts-sauvegarde.jsonl. Arrêt après 3 erreurs de suite.
 """
 import json
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -48,17 +50,35 @@ def meme_date(a, b):
     return lire(a) == lire(b)
 
 
+_LIENS = {}
+
+
+def lien_mort(texte, session=requests):
+    """Premier lien https du texte qui ne répond pas 200 (réponse gardée en mémoire), sinon None."""
+    for url in re.findall(r"https://\S+", texte):
+        if url not in _LIENS:
+            try:
+                _LIENS[url] = session.get(url, timeout=30, allow_redirects=False).status_code == 200
+            except requests.RequestException:
+                return url
+        if not _LIENS[url]:
+            return url
+    return None
+
+
 def corps(entree, compte):
     media = {"url": entree["media_url"]}
     if entree.get("thumbnail_ms") is not None:
         media["thumbnail_timestamp_ms"] = entree["thumbnail_ms"]
-    return {
+    reglages = account_configuration(BY_KEY[entree["network"]], entree)
+    payload = {
         "caption": entree["text"], "social_accounts": [compte], "media": [media],
         "external_id": f"{entree['pack']}:{entree['network']}", "isDraft": False,
-        "account_configurations": [{"social_account_id": compte,
-                                    "configuration": account_configuration(BY_KEY[entree["network"]], entree)}],
         "scheduled_at": entree["scheduled_at"],
     }
+    if reglages:
+        payload["account_configurations"] = [{"social_account_id": compte, "configuration": reglages}]
+    return payload
 
 
 def corriger(client, journal, sauvegarde, entree, compte, modifier, attente=30.0):
@@ -81,6 +101,9 @@ def corriger(client, journal, sauvegarde, entree, compte, modifier, attente=30.0
     quand = datetime.fromisoformat(entree["scheduled_at"])
     if quand < datetime.now(timezone.utc) + timedelta(hours=1):
         return "sauté : publication dans moins d'une heure"
+    mort = lien_mort(entree["text"])
+    if mort:
+        return f"sauté : page pas en ligne ({mort})"
     if not modifier:
         return "à corriger"
 
@@ -104,7 +127,7 @@ def corriger(client, journal, sauvegarde, entree, compte, modifier, attente=30.0
     if (nouveau.raw.get("caption") != entree["text"] or nouveau.status != "scheduled"
             or not meme_date(nouveau.scheduled_at, entree["scheduled_at"])):
         raise RuntimeError(f"{ext} : modification non confirmée (statut {nouveau.status})")
-    journal.append(entree["pack"], "post", network=entree["network"], action="maj_youtube", mode="live",
+    journal.append(entree["pack"], "post", network=entree["network"], action="maj_texte", mode="live",
                    pfm_post_id=nouveau.id, status=nouveau.status, scheduled_at=nouveau.scheduled_at,
                    external_id=ext, payload_hash=None, media_url=entree["media_url"])
     return "corrigé"
@@ -118,16 +141,19 @@ def main(argv):
     s = load_settings()
     if mode and not s.allow_live:
         sys.exit("Refusé : ce serveur n'autorise pas la publication réelle (PUBLISH_ALLOW_LIVE).")
-    compte = s.pfm_accounts.get("youtube") or sys.exit("PFM_ACCOUNT_YOUTUBE absent.")
+    comptes = {n: s.pfm_accounts.get(BY_KEY[n].account_key) for n in {e["network"] for e in entrees}}
+    if not all(comptes.values()):
+        sys.exit("Compte absent des variables du service : " + ", ".join(n for n, c in comptes.items() if not c))
     client = PostForMeClient(requests.Session(), s.pfm_base_url, s.pfm_api_key, s.pfm_auth_via_proxy)
     journal = Journal(s.journal_path, s.locks_dir)
     if mode == "--un":
         entrees = [max(entrees, key=lambda e: (e["scheduled_at"], e["network"] == "youtube"))]
+    entrees = sorted(entrees, key=lambda e: e["scheduled_at"])  # les plus proches d'abord
     bilan, erreurs_suite = {}, 0
     for i, e in enumerate(entrees, 1):
         try:
-            r, erreurs_suite = corriger(client, journal, s.data_dir / "maj-youtube-sauvegarde.jsonl",
-                                        e, compte, bool(mode)), 0
+            r, erreurs_suite = corriger(client, journal, s.data_dir / "maj-posts-sauvegarde.jsonl",
+                                        e, comptes[e["network"]], bool(mode)), 0
         except Exception as exc:  # un post en échec n'empêche pas les suivants
             r, erreurs_suite = "ERREUR : " + s.redact(str(exc))[:300], erreurs_suite + 1
         bilan[r.split(" :")[0]] = bilan.get(r.split(" :")[0], 0) + 1
