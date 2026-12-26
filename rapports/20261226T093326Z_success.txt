@@ -1,0 +1,12 @@
+Clé reçue : 64 caractères
+Suivi du pack UDR_disparus2026_film_facebook_V1
+[UDR publication] UDR_disparus2026_film_facebook_V1 — suivi : 1 en cours
+
+Rapport généré le 2026-12-26T09:33:26+00:00 (UTC)
+
+■ Facebook : EN COURS
+    statut Post For Me : processing
+    date : 2026-12-26T09:31:00+00:00
+    id Post For Me : sp_btTBRkHzazwOCgBHe3Am
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798276971/udr-publish/UDR_disparus2026_film_facebook_V1/vertical.mp4
+
