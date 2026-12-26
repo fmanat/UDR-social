@@ -1,0 +1,14 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_disparus2026_film_facebook_V1 (live, 2026-12-26T10:29:00+01:00)
+HTTP 200
+[UDR publication] UDR_disparus2026_film_facebook_V1 — pack refusé
+
+Rapport généré le 2026-12-26T09:21:30+00:00 (UTC)
+
+PACK REFUSÉ — aucun réseau n'a été touché. Corrigez puis redéposez :
+  - vidéo vertical « UDR_disparus2026_film_facebook_V1_9x16.mp4 » : débit audio 160 kbit/s : 128 kbit/s attendu
+
+RESULTAT_JSON_DEBUT
+{"errors":["vid\u00e9o vertical \u00ab UDR_disparus2026_film_facebook_V1_9x16.mp4 \u00bb : d\u00e9bit audio 160 kbit/s : 128 kbit/s attendu"],"generated_at":"2026-12-26T09:21:30+00:00","kind":"depot","media":{},"networks":[],"ok":false,"pack_id":"UDR_disparus2026_film_facebook_V1","refused":true,"report_subject":"[UDR publication] UDR_disparus2026_film_facebook_V1 \u2014 pack refus\u00e9","report_text":"[UDR publication] UDR_disparus2026_film_facebook_V1 \u2014 pack refus\u00e9\n\nRapport g\u00e9n\u00e9r\u00e9 le 2026-12-26T09:21:30+00:00 (UTC)\n\nPACK REFUS\u00c9 \u2014 aucun r\u00e9seau n'a \u00e9t\u00e9 touch\u00e9. Corrigez puis red\u00e9posez :\n  - vid\u00e9o vertical \u00ab UDR_disparus2026_film_facebook_V1_9x16.mp4 \u00bb : d\u00e9bit audio 160 kbit/s : 128 kbit/s attendu\n","summary":{},"warnings":[]}
+
+RESULTAT_JSON_FIN
