@@ -1,0 +1,20 @@
+{
+  "id": "UDR_disparus2026_film_tiktok_V1",
+  "title": "Ils nous ont quittés en 2026 : version TikTok",
+  "publish": {
+    "mode": "live",
+    "schedule": "2026-12-27T18:00:00+01:00"
+  },
+  "media": {
+    "vertical": "UDR_disparus2026_film_tiktok_V1_9x16.mp4",
+    "horizontal": "UDR_disparus2026_film_V4_web_1080p.mp4"
+  },
+  "posts": {
+    "tiktok": {
+      "media": "vertical",
+      "text": "Ils nous ont quittés en 2026.\nNathalie Baye, Michael Caine, Clint Eastwood, Loana, Chuck Norris, Bonnie Tyler…\nLeurs visages, dessinés un par un.\nLequel vous a le plus marqué ?\nLien en bio.\n#hommage #mémoire #undernierregard #vosges #aube"
+    }
+  },
+  "founder_comment": "",
+  "notes": ""
+}
