@@ -1,0 +1,60 @@
+Clé reçue : 64 caractères
+Suivi du pack UDR_jourpourjour_M_Ravel_ivoire_V1
+[UDR publication] UDR_jourpourjour_M_Ravel_ivoire_V1 — suivi : 8 publié, 1 en cours
+
+Rapport généré le 2026-12-28T08:33:43+00:00 (UTC)
+
+■ Facebook : PUBLIÉ
+    publié
+    id Post For Me : sp_jJ5arcuc3Qr6KQXJo4Fnx
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982903/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/vertical.mp4
+    post : https://facebook.com/1123271940877731/videos/29482589761405476
+
+■ Instagram : PUBLIÉ
+    publié
+    id Post For Me : sp_tS9oNHim35jR9RdNRgO
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982903/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/vertical.mp4
+    post : https://www.instagram.com/reel/DhfCCPez_L9/
+
+■ YouTube : PUBLIÉ
+    publié
+    id Post For Me : sp_CckgR0hK7OMDGQp8jxTWX
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982899/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/horizontal.mp4
+    post : https://www.youtube.com/watch?v=P_yu1H5RDkg
+
+■ YouTube Shorts : PUBLIÉ
+    publié
+    id Post For Me : sp_fQ0OeRyxVaGNjPvu1dbrE
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982903/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/vertical.mp4
+    post : https://www.youtube.com/watch?v=2hQzy7jk4tY
+
+■ TikTok : EN COURS
+    statut Post For Me : processing
+    date : 2026-12-28T08:00:00+00:00
+    id Post For Me : sp_hEOdMSXYkWQT5MUBKnhT
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982903/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/vertical.mp4
+
+■ LinkedIn : PUBLIÉ
+    publié
+    id Post For Me : sp_EopGE7TDCQc4Jk3AKGdos
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982899/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/horizontal.mp4
+    post : https://www.linkedin.com/feed/update/urn:li:ugcPost:7543224729156087808
+
+■ X : PUBLIÉ
+    publié
+    id Post For Me : sp_cdGbyhjKhAmW5FAWhoygz
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982899/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/horizontal.mp4
+    post : https://twitter.com/user/status/2137459013725909365
+
+■ Repère Funéraire (fil) : PUBLIÉ
+    publié
+    id Post For Me : sp_U3b6OLzCZTwmHBw4UYHRQ
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982899/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/horizontal.mp4
+    post : https://facebook.com/1457549967433001/videos/1486629310345430
+
+■ Repère Funéraire (Reel) : PUBLIÉ
+    publié
+    id Post For Me : sp_mM1RU6AjKPUhHQySOXTuf
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1796982903/udr-publish/UDR_jourpourjour_M_Ravel_ivoire_V1/vertical.mp4
+    post : https://www.facebook.com/reel/1828804288200529/
+
