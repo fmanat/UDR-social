@@ -1,0 +1,19 @@
+Clé reçue : 64 caractères
+Envoi du pack UDR_merci_500000_vues_V1 (live, 2027-01-02T10:17:33+01:00)
+HTTP 200
+[UDR publication] UDR_merci_500000_vues_V1 — pack refusé
+
+Rapport généré le 2027-01-02T09:12:46+00:00 (UTC)
+
+PACK REFUSÉ — aucun réseau n'a été touché. Corrigez puis redéposez :
+  - Facebook : date de publication 2027-01-02T10:17:33+01:00 déjà passée (ou à moins de 5 min) — pack refusé, rien n'est publié immédiatement
+  - Instagram : date de publication 2027-01-02T10:17:33+01:00 déjà passée (ou à moins de 5 min) — pack refusé, rien n'est publié immédiatement
+  - YouTube Shorts : date de publication 2027-01-02T10:17:33+01:00 déjà passée (ou à moins de 5 min) — pack refusé, rien n'est publié immédiatement
+  - TikTok : date de publication 2027-01-02T10:17:33+01:00 déjà passée (ou à moins de 5 min) — pack refusé, rien n'est publié immédiatement
+  - LinkedIn : date de publication 2027-01-02T10:17:33+01:00 déjà passée (ou à moins de 5 min) — pack refusé, rien n'est publié immédiatement
+  - X : date de publication 2027-01-02T10:17:33+01:00 déjà passée (ou à moins de 5 min) — pack refusé, rien n'est publié immédiatement
+
+RESULTAT_JSON_DEBUT
+{"errors":["Facebook : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement","Instagram : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement","YouTube Shorts : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement","TikTok : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement","LinkedIn : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement","X : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement"],"generated_at":"2027-01-02T09:12:46+00:00","kind":"depot","media":{},"networks":[],"ok":false,"pack_id":"UDR_merci_500000_vues_V1","refused":true,"report_subject":"[UDR publication] UDR_merci_500000_vues_V1 \u2014 pack refus\u00e9","report_text":"[UDR publication] UDR_merci_500000_vues_V1 \u2014 pack refus\u00e9\n\nRapport g\u00e9n\u00e9r\u00e9 le 2027-01-02T09:12:46+00:00 (UTC)\n\nPACK REFUS\u00c9 \u2014 aucun r\u00e9seau n'a \u00e9t\u00e9 touch\u00e9. Corrigez puis red\u00e9posez :\n  - Facebook : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement\n  - Instagram : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement\n  - YouTube Shorts : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement\n  - TikTok : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement\n  - LinkedIn : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement\n  - X : date de publication 2027-01-02T10:17:33+01:00 d\u00e9j\u00e0 pass\u00e9e (ou \u00e0 moins de 5 min) \u2014 pack refus\u00e9, rien n'est publi\u00e9 imm\u00e9diatement\n","summary":{},"warnings":[]}
+
+RESULTAT_JSON_FIN
