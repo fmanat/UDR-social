@@ -1,0 +1,42 @@
+Clé reçue : 64 caractères
+Suivi du pack UDR_merci_500000_vues_V1
+[UDR publication] UDR_merci_500000_vues_V1 — suivi : 6 publié
+
+Rapport généré le 2027-01-02T09:23:32+00:00 (UTC)
+
+■ Facebook : PUBLIÉ
+    publié
+    id Post For Me : sp_sZAelvAWRCOUrzqgD497X
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798881202/udr-publish/UDR_merci_500000_vues_V1/vertical.mp4
+    post : https://facebook.com/1123271940877731/videos/2040308036944751
+
+■ Instagram : PUBLIÉ
+    publié
+    id Post For Me : sp_iNts6EAY7V776XNd2e8St
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798881202/udr-publish/UDR_merci_500000_vues_V1/vertical.mp4
+    post : https://www.instagram.com/reel/DhsC6OSAxUd/
+
+■ YouTube Shorts : PUBLIÉ
+    publié
+    id Post For Me : sp_AISmIDCVkfNeiYPAUSIR
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798881202/udr-publish/UDR_merci_500000_vues_V1/vertical.mp4
+    post : https://www.youtube.com/watch?v=j-Yz9lNFs_U
+
+■ TikTok : PUBLIÉ
+    publié (lien du profil TikTok : Post For Me ne renvoie pas le lien de la vidéo)
+    id Post For Me : sp_YYQiTwpCIEl63s0TG2TsI
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798881202/udr-publish/UDR_merci_500000_vues_V1/vertical.mp4
+    post : https://www.tiktok.com/@un.dernier.regard
+
+■ LinkedIn : PUBLIÉ
+    publié
+    id Post For Me : sp_PfjFH6ju0GWZQRLs2Jkt
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798881200/udr-publish/UDR_merci_500000_vues_V1/horizontal.mp4
+    post : https://www.linkedin.com/feed/update/urn:li:ugcPost:7545056973189439488
+
+■ X : PUBLIÉ
+    publié
+    id Post For Me : sp_Tf7fkVIHImgJ9yMkqYkK
+    vidéo : https://res.cloudinary.com/dl8itl9nw/video/upload/v1798881200/udr-publish/UDR_merci_500000_vues_V1/horizontal.mp4
+    post : https://twitter.com/user/status/2139291288700678376
+
